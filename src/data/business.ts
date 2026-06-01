@@ -257,6 +257,34 @@ export const rooms = [
   },
 ];
 
+export const premiumSpaces = [
+  {
+    id: "premium-flat",
+    name: "Premium 3BHK Flat",
+    occupancy: "6 Persons",
+    sharing: "3BHK Flat with Kitchen & Living Room",
+    badge: "Premium Space",
+    image: "1493809842364-78817add7ffb",
+    variants: [
+      {
+        type: "premium" as const,
+        price: "Enquire",
+        priceNote: "per month",
+        facilities: [
+          "3 Bedrooms with attached bathrooms",
+          "Fully equipped kitchen",
+          "Spacious living room",
+          "Premium furnishings",
+          "Dedicated study lounge",
+          "Daily housekeeping",
+          "24/7 security",
+        ],
+        available: true,
+      },
+    ],
+  },
+];
+
 export const amenities = [
   { name: "High-Speed WiFi", icon: "Wifi" },
   { name: "CC Cameras", icon: "Camera" },
