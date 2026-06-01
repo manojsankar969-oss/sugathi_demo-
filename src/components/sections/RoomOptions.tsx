@@ -133,9 +133,9 @@ export function RoomOptions() {
                   <Crown className="h-4 w-4" />
                   Premium Spaces
                 </span>
-                <h2 className="text-3xl font-bold text-ink">3BHK flat with kitchen and living room</h2>
+                <h2 className="text-3xl font-bold text-ink"> flat with kitchen and living room</h2>
                 <p className="max-w-2xl text-sm text-stone-600">
-                  Premium accommodation is offered as a full 3BHK flat with separate kitchen, living room, and premium furnishings — ideal for guests who want flat-style comfort.
+                  Premium accommodation is offered as a full  flat with separate kitchen, living room, and premium furnishings — ideal for guests who want flat-style comfort.
                 </p>
               </div>
             </div>
