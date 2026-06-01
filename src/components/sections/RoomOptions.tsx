@@ -1,5 +1,4 @@
 import { Check, Crown } from "lucide-react";
-import { motion } from "framer-motion";
 import { getWhatsAppUrl, roomVariants, rooms, premiumSpaces } from "../../data/business";
 import { SectionHeading } from "../ui/SectionHeading";
 import { Reveal } from "../../hooks/useAnimations";
