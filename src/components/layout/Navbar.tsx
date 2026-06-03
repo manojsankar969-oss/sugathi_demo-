@@ -6,7 +6,6 @@ import { business, getPhoneUrl, getWhatsAppUrl } from "../../data/business";
 const navLinks = [
   { label: "Why Us", href: "#why-us" },
   { label: "Rooms", href: "#rooms" },
-  { label: "Amenities", href: "#amenities" },
   { label: "Gallery", href: "#gallery" },
   { label: "Reviews", href: "#reviews" },
   { label: "FAQ", href: "#faq" },

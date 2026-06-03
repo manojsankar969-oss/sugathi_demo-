@@ -14,7 +14,7 @@ export function LifestyleGallery() {
         <Reveal>
           <SectionHeading
             eyebrow="Lifestyle Gallery"
-            title="See Life at Sugathi HomeTel PG"
+            title="See Life at Sugathi HomeTel Premium Rooms"
             subtitle="A glimpse into the spaces where comfort meets community — clean rooms, modern common areas, and a welcoming atmosphere."
           />
         </Reveal>

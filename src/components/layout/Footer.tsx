@@ -28,7 +28,6 @@ export function Footer() {
               {[
                 { label: "Why Us", href: "#why-us" },
                 { label: "Rooms", href: "#rooms" },
-                { label: "Amenities", href: "#amenities" },
                 { label: "Gallery", href: "#gallery" },
                 { label: "Reviews", href: "#reviews" },
                 { label: "FAQ", href: "#faq" },

@@ -260,9 +260,9 @@ export const rooms = [
 export const premiumSpaces = [
   {
     id: "premium-1bhk",
-    name: "Premium 1BHK",
-    occupancy: "1-2 Persons",
-    sharing: "Private 1BHK with Kitchenette",
+    name: "Flat with single-sharing",
+    occupancy: "1 Person",
+    sharing: "Flat with Kitchenette",
     badge: "Premium Space",
     image: "1493809842364-78817add7ffb",
     variants: [
@@ -285,9 +285,9 @@ export const premiumSpaces = [
   },
   {
     id: "premium-2bhk",
-    name: "Premium 2BHK",
-    occupancy: "2-4 Persons",
-    sharing: "2BHK with full kitchen",
+    name: "Flat with twin-sharing",
+    occupancy: "2 Persons",
+    sharing: "Flat with full kitchen",
     badge: "Premium Space",
     image: "1505693416386-d0b0b5c05d2d",
     variants: [
@@ -310,9 +310,9 @@ export const premiumSpaces = [
   },
   {
     id: "premium-3bhk",
-    name: "Premium 3BHK",
-    occupancy: "4-6 Persons",
-    sharing: "3BHK with kitchen & living room",
+    name: "Flat with triple-sharing",
+    occupancy: "3 Persons",
+    sharing: "Flat with kitchen & living room",
     badge: "Premium Space",
     image: "1540578477-f7e3bdddb0f4",
     variants: [
@@ -335,9 +335,9 @@ export const premiumSpaces = [
   },
   {
     id: "premium-4bhk",
-    name: "Premium 4BHK",
-    occupancy: "6-8 Persons",
-    sharing: "4BHK flat with large kitchen",
+    name: "Flat with quad-sharing",
+    occupancy: "4 Persons",
+    sharing: "Flat with large kitchen",
     badge: "Premium Space",
     image: "1522708323590-d24dbb6b0267",
     variants: [
@@ -383,44 +383,34 @@ export const amenities = [
 
 export const gallery = [
   {
-    src: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
-    alt: "Modern furnished PG room with natural light",
+    src: "/sugathi room 1.jpeg",
+    alt: "Sugathi room with three single beds",
     category: "Rooms",
   },
   {
-    src: "https://images.unsplash.com/photo-1555854877-dab678e58669?w=800&q=80",
+    src: "/sugathi common room.jpeg",
     alt: "Clean and spacious shared living area",
-    category: "Common Areas",
+    category: "Common Room",
   },
   {
-    src: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
-    alt: "Well-maintained bedroom with study setup",
-    category: "Rooms",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80",
-    alt: "Modern kitchen with self-cooking facilities",
+    src: "/sugathi kitchen.jpeg",
+    alt: "Sugathi kitchen with refrigerator and cooking facilities",
     category: "Kitchen",
   },
   {
-    src: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80",
-    alt: "Premium co-living lounge space",
+    src: "/sugathi common room 2.jpeg",
+    alt: "Sugathi common room with yellow seating area",
     category: "Common Areas",
   },
   {
-    src: "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=800&q=80",
-    alt: "Organized wardrobe and storage space",
+    src: "/sugathi room 2.jpeg",
+    alt: "Sugathi spacious shared room with beds and TV",
     category: "Rooms",
   },
   {
-    src: "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80",
-    alt: "Bright and airy living space",
-    category: "Common Areas",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
-    alt: "Comfortable dining and social area",
-    category: "Dining",
+    src: "/sugathi room 3.jpeg",
+    alt: "Sugathi room with yellow walls and three beds",
+    category: "Rooms",
   },
 ];
 

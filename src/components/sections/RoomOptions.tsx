@@ -1,4 +1,4 @@
-import { Check, Crown } from "lucide-react";
+import { Crown } from "lucide-react";
 import { getWhatsAppUrl, roomVariants, rooms, premiumSpaces } from "../../data/business";
 import { SectionHeading } from "../ui/SectionHeading";
 import { Reveal } from "../../hooks/useAnimations";
@@ -47,32 +47,12 @@ function RoomCard({ room, variantType }: { room: (typeof rooms)[number]; variant
           <p className="mt-1 text-sm font-medium text-brand-600">{room.occupancy}</p>
         </div>
 
-        <div className="mt-4">
-          <span className={`inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm font-semibold ${
-            variantType === "premium" ? "bg-gold-100 text-gold-700" : "bg-stone-100 text-stone-700"
-          }`}>
-            {variantMeta.label}
-          </span>
-          <p className="mt-3 text-xs text-muted">{variantMeta.description}</p>
-        </div>
-
         <div className="mt-6 flex items-baseline justify-between">
           <p className={`font-display text-2xl font-bold ${variantType === "premium" ? "text-gold-600" : "text-brand-700"}`}>
             {variant.price}
           </p>
           <p className="text-xs text-muted">{variant.priceNote}</p>
         </div>
-
-        <ul className="mt-4 flex-1 space-y-2">
-          {variant.facilities.map((f) => (
-            <li key={f} className="flex items-start gap-2 text-sm text-stone-600">
-              <Check
-                className={`mt-0.5 h-4 w-4 shrink-0 ${variantType === "premium" ? "text-gold-500" : "text-brand-500"}`}
-              />
-              {f}
-            </li>
-          ))}
-        </ul>
 
         <a
           href={getWhatsAppUrl(
@@ -118,7 +98,7 @@ export function RoomOptions() {
             </div>
 
             <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
-              {rooms.map((room) => (
+              {[...rooms].reverse().map((room) => (
                 <Reveal key={room.id}>
                   <RoomCard room={room} variantType="regular" />
                 </Reveal>
